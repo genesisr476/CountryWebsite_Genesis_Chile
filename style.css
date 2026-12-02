@@ -4,7 +4,7 @@
 
 a{
     text-decoration:none;
-    color:darkgoldenrod
+    color:rgb(31, 6, 6)
 }
 
 .container{
@@ -14,7 +14,7 @@ a{
 .navbar {
       display: flex;
       justify-content: space-between;
-      background-color:lightsalmon;
+      background-color:rgb(184, 106, 106);
       padding: 12px 20px;
     }
 .center{
@@ -27,4 +27,15 @@ a{
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+
+
+.column{
+  flex-direction: column;
+}
+
+p{ 
+    font-size:xx-large;
+    
 }
