@@ -1,0 +1,30 @@
+*{
+    font-family: Arial;
+}
+
+a{
+    text-decoration:none;
+    color:darkgoldenrod
+}
+
+.container{
+    display:flex;
+}
+
+.navbar {
+      display: flex;
+      justify-content: space-between;
+      background-color:lightsalmon;
+      padding: 12px 20px;
+    }
+.center{
+    text-align:center;
+}
+
+#main,
+#sample {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
