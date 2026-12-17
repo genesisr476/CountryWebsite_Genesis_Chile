@@ -13,15 +13,7 @@ a{
     gap:30px;
 }
 
-.right{
-    width:50%;
-    text-align: right;
-}
 
-.left{
-    width:50%;
-    text-align: left;
-}
 .navbar {
       display: flex;
       justify-content: space-between;
@@ -42,7 +34,7 @@ a{
 }
 
 p{ 
-    font-size:xx-large;
+    font-size:xx-large
     
 }
 
