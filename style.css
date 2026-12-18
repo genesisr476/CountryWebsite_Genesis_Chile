@@ -34,7 +34,7 @@ a{
 }
 
 p{ 
-    font-size:xx-large
+    font-size:medium;
     
 }
 
@@ -48,3 +48,15 @@ h1{
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
+.plate {
+    width:250px;
+    background-color: rgb(222, 80, 80);
+    padding:20px;
+    border: 2px solid;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+.plate:hover{
+    border-color: red;
+}
