@@ -4,7 +4,7 @@
 
 a{
     text-decoration:none;
-    color:rgb(31, 6, 6)
+    color:rgb(73, 23, 23)
 }
 
 .container{
@@ -34,7 +34,7 @@ a{
 }
 
 p{ 
-    font-size:medium;
+    font-size:large;
     
 }
 
@@ -49,7 +49,7 @@ h1{
 }
 
 .plate {
-    width:250px;
+    width:400px;
     background-color: rgb(222, 80, 80);
     padding:20px;
     border: 2px solid;
@@ -59,4 +59,21 @@ h1{
 
 .plate:hover{
     border-color: red;
+}
+
+img{
+    filter: brightness(90%);
+    border-radius: 20px;
+    box-shadow: 5px;
+    
+}
+
+img:hover{
+    filter:none;
+}
+
+#footer{
+    background-color: brown;
+  color:rgb(255, 255, 255);
+  padding:20px;
 }
